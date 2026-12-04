@@ -1,8 +1,10 @@
+> Maintained in [chirag127/ig-unfollow-nonfollowers-userscript](https://github.com/chirag127/ig-unfollow-nonfollowers-userscript). [Install](https://raw.githubusercontent.com/chirag127/ig-unfollow-nonfollowers-userscript/main/ig-unfollow-nonfollowers.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # Instagram: Unfollow Non-Followers
 
 A single-file userscript that reads **your own** Instagram graph, shows every account **you follow that does not follow you back**, and unfollows them in bulk through Instagram's own API — with a whitelist, a hard cap, and a dry run before anything is sent.
 
-> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). One repo, one script.
+> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). Maintained in the central userscripts repository.
 
 ## ✨ What it does
 
@@ -17,7 +19,7 @@ A single-file userscript that reads **your own** Instagram graph, shows every ac
 
 Read the [userscript install guide](https://github.com/chirag127/userscript-install-guide) once, then:
 
-**[Install ig-unfollow-nonfollowers-userscript.user.js](https://github.com/chirag127/ig-unfollow-nonfollowers-userscript/raw/main/ig-unfollow-nonfollowers-userscript.user.js)**
+**[Install ig-unfollow-nonfollowers.user.js](https://raw.githubusercontent.com/chirag127/ig-unfollow-nonfollowers-userscript/main/ig-unfollow-nonfollowers.user.js)**
 
 Requires a userscript manager (ScriptCat, Tampermonkey, Violentmonkey) and a logged-in Instagram session in the same browser.
 
@@ -43,22 +45,8 @@ This drives **your real account**. Bulk unfollowing too fast can trigger a tempo
 
 ## 🧠 Docs
 
-The repo ships an [OKF knowledge bundle](../../../../../docs/okf/index.md): endpoint notes, design rules and test steps live in [AGENTS.md](AGENTS.md).
+See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## 📄 License
 
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/ig-unfollow-nonfollowers-userscript.md`](../../../../../docs/okf/scripts/ig-unfollow-nonfollowers-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.
