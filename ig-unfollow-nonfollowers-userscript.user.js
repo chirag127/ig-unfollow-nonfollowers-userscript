@@ -8,9 +8,9 @@
 // @match        https://www.instagram.com/*
 // @icon         https://www.instagram.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/ig-unfollow-nonfollowers-userscript
-// @supportURL   https://github.com/chirag127/ig-unfollow-nonfollowers-userscript/issues
-// @downloadURL  https://github.com/chirag127/ig-unfollow-nonfollowers-userscript/raw/main/ig-unfollow-nonfollowers-userscript.user.js
-// @updateURL    https://github.com/chirag127/ig-unfollow-nonfollowers-userscript/raw/main/ig-unfollow-nonfollowers-userscript.user.js
+// @supportURL  https://github.com/chirag127/ig-unfollow-nonfollowers-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/ig-unfollow-nonfollowers-userscript/main/ig-unfollow-nonfollowers.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/ig-unfollow-nonfollowers-userscript/main/ig-unfollow-nonfollowers.user.js
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @noframes
