@@ -43,6 +43,34 @@ Requires a userscript manager (ScriptCat, Tampermonkey, Violentmonkey) and a log
 
 This drives **your real account**. Bulk unfollowing too fast can trigger a temporary action block — the cap and pacing exist for that reason. Start with a cap of 20–50, then raise it. The script never posts content and never touches DMs.
 
+## Test
+
+```bash
+node --check ig-unfollow-nonfollowers.user.js
+```
+
+Healthy output is empty with exit code 0. This checks syntax only, not live-site behavior.
+
+## Configuration
+
+Set in the panel and persisted with `GM_setValue`:
+
+- `iguf.cap`: hard cap per run (default 50, input range 1-500).
+- `iguf.whitelist`: usernames never unfollowed, one per line.
+- `iguf.pos`, `iguf.size`: panel position and size.
+
+Constants in the script: `PAGE = 24`, `CONCURRENCY = 3`, `MAX_PAGES = 200`.
+
+## Project layout
+
+| File | Purpose |
+|------|---------|
+| `ig-unfollow-nonfollowers.user.js` | The script. Edit this. |
+| `ig-unfollow-nonfollowers-userscript.user.js` | Byte-identical copy of the script. |
+| `AGENTS.md` | Agent rules and endpoint notes. |
+| `okf/` | Knowledge bundle. |
+| `LICENSE` | MIT. |
+
 ## 🧠 Docs
 
 See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
