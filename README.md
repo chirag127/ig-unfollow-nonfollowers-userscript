@@ -1,4 +1,4 @@
-> Maintained in [chirag127/ig-unfollow-nonfollowers-userscript](https://github.com/chirag127/ig-unfollow-nonfollowers-userscript). [Install](https://raw.githubusercontent.com/chirag127/ig-unfollow-nonfollowers-userscript/main/ig-unfollow-nonfollowers.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+> Maintained in [chirag127/ig-unfollow-nonfollowers-userscript](https://github.com/chirag127/ig-unfollow-nonfollowers-userscript). [Install](https://raw.githubusercontent.com/chirag127/ig-unfollow-nonfollowers-userscript/main/ig-unfollow-nonfollowers.user.js) · [Catalog](https://userscripts.oriz.in)
 
 # Instagram: Unfollow Non-Followers
 
@@ -66,14 +66,13 @@ Constants in the script: `PAGE = 24`, `CONCURRENCY = 3`, `MAX_PAGES = 200`.
 | File | Purpose |
 |------|---------|
 | `ig-unfollow-nonfollowers.user.js` | The script. Edit this. |
-| `ig-unfollow-nonfollowers-userscript.user.js` | Byte-identical copy of the script. |
 | `AGENTS.md` | Agent rules and endpoint notes. |
 | `okf/` | Knowledge bundle. |
 | `LICENSE` | MIT. |
 
 ## 🧠 Docs
 
-See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
+See the collection's [migration documentation](https://github.com/chirag127/userscripts/blob/main/docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## 📄 License
 

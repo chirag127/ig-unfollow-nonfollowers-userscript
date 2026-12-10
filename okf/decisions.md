@@ -14,4 +14,4 @@ generated: {by: claude-code, at: 2026-12-07}
 - **Pacing.** 3 workers, 150-400 ms jitter, 429 back-off. This lowers the risk of an action block.
 - **One file, no dependencies.** No bundler or npm.
 - **Persisted settings.** Cap, whitelist, and panel geometry use `GM_getValue`/`GM_setValue`.
-- **Two identical script files.** [GUESS] The `-userscript` copy matches the upstream repo name.
+- **One script file.** Installs and updates use `ig-unfollow-nonfollowers.user.js`. The identical `-userscript.user.js` copy was removed 2026-12-10.
